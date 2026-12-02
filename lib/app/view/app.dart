@@ -1,22 +1,32 @@
-import 'package:kasbit/counter/counter.dart';
+import 'package:kasbit/app/router/router.dart';
+import 'package:kasbit/app/style/style.dart';
 import 'package:kasbit/l10n/l10n.dart';
 import 'package:material_ui/material_ui.dart';
 
-class App extends StatelessWidget {
+class KasbitApp extends StatefulWidget {
   const new({super.key});
 
   @override
+  State<KasbitApp> createState() => _KasbitAppState();
+}
+
+class _KasbitAppState extends State<KasbitApp> {
+  final _appRouter = AppRouter();
+
+  @override
+  void dispose() {
+    _appRouter.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      theme: ThemeData(
-        appBarTheme: AppBarTheme(
-          backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        ),
-        useMaterial3: true,
-      ),
+    return MaterialApp.router(
+      debugShowCheckedModeBanner: false,
+      theme: AppTheme.light,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
-      home: const CounterPage(),
+      routerConfig: _appRouter.config(),
     );
   }
 }

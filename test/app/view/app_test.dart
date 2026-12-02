@@ -3,13 +3,16 @@
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:kasbit/app/app.dart';
-import 'package:kasbit/counter/counter.dart';
+import 'package:kasbit/features/home/home.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
-  group('App', () {
-    testWidgets('renders CounterPage', (tester) async {
-      await tester.pumpWidget(App());
-      expect(find.byType(CounterPage), findsOneWidget);
+  group('KasbitApp', () {
+    testWidgets('renders MaterialApp.router and HomePage', (tester) async {
+      await tester.pumpWidget(KasbitApp());
+      await tester.pumpAndSettle();
+      expect(find.byType(MaterialApp), findsOneWidget);
+      expect(find.byType(HomePage), findsOneWidget);
     });
   });
 }
