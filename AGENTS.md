@@ -160,6 +160,7 @@ Setiap entitas data persisten pada aplikasi Kasbit wajib menyiapkan kolom dasar 
 Seluruh commit pada project ini mengikuti gaya standar commit **Abiyyu** (`tfa_mobile` & `mobile-apps`):
 
 - **Format**: `<type>: <deskripsi singkat>` (**tanpa scope** `(...)`, single-line).
+- **Commit Bertahap per Module**: Commit dilakukan secara bertahap dan terpisah sesuai module/layer (misalnya dependencies, core, style/theme, router, fitur, l10n, dan app/test) — hindari menggabungkan perubahan lintas banyak module dalam satu commit besar.
 - **Bahasa & Gaya**: Bahasa Inggris, **lowercase** di awal deskripsi setelah `: `, menggunakan kata kerja **imperatif** yang singkat dan jelas (`add`, `create`, `implement`, `use`, `update`, `change`, `remove`, `rename`, `tidy up`).
 - **Types**:
   - `feat:` — fitur, widget, halaman, service, atau komponen baru (contoh: `feat: create segmented widget`)
