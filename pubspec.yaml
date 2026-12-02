@@ -8,6 +8,7 @@ environment:
   flutter: ^3.47.0
 
 dependencies:
+  auto_route: ^11.2.0
   bloc: ^9.2.1
   flutter:
     sdk: flutter
@@ -18,9 +19,11 @@ dependencies:
   material_ui: ^1.1.1
 
 dev_dependencies:
+  auto_route_generator: ^10.6.0
   bloc_lint: ^0.4.2
   bloc_test: ^10.0.0
   bloc_tools: ^0.1.0-dev.24
+  build_runner: ^2.16.1
   flutter_test:
     sdk: flutter
   mocktail: ^1.0.5
