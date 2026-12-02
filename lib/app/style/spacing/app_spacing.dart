@@ -1,0 +1,17 @@
+class AppSpacing {
+  new _();
+
+  static const double space0 = 2;
+  static const double space1 = 4;
+  static const double space2 = 8;
+  static const double space3 = 12;
+  static const double space4 = 16;
+  static const double space6 = 24;
+  static const double space8 = 32;
+  static const double space10 = 40;
+  static const double space12 = 48;
+  static const double space14 = 56;
+  static const double space16 = 64;
+  static const double space18 = 72;
+  static const double space20 = 80;
+}
