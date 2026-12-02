@@ -152,3 +152,19 @@ Setiap entitas data persisten pada aplikasi Kasbit wajib menyiapkan kolom dasar 
 | Run development | `fvm flutter run --flavor development -t lib/main_development.dart` |
 | Run staging | `fvm flutter run --flavor staging -t lib/main_staging.dart` |
 | Run production | `fvm flutter run --flavor production -t lib/main_production.dart` |
+
+---
+
+## 8. Konvensi Commit Message
+
+Seluruh commit pada project ini mengikuti gaya standar commit **Abiyyu** (`tfa_mobile` & `mobile-apps`):
+
+- **Format**: `<type>: <deskripsi singkat>` (**tanpa scope** `(...)`, single-line).
+- **Bahasa & Gaya**: Bahasa Inggris, **lowercase** di awal deskripsi setelah `: `, menggunakan kata kerja **imperatif** yang singkat dan jelas (`add`, `create`, `implement`, `use`, `update`, `change`, `remove`, `rename`, `tidy up`).
+- **Types**:
+  - `feat:` — fitur, widget, halaman, service, atau komponen baru (contoh: `feat: create segmented widget`)
+  - `refactor:` — penyesuaian kode/UI, pemindahan file, update state/skema/model, pembersihan kode (contoh: `refactor: tidy up code`)
+  - `fix:` — perbaikan bug, overflow, logic, atau error (contoh: `fix: widget overflow`)
+  - `chore:` — penambahan/upgrade library, konfigurasi env, atau tooling (contoh: `chore: add fl_chart library`)
+  - `docs:` — dokumentasi, README, atau changelog (contoh: `docs: update changelog`)
+  - `style:` — penyesuaian formatting/style
