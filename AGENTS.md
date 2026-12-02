@@ -8,7 +8,7 @@ Dokumen ini adalah panduan resmi pengembangan project **Kasbit** (`com.bitterbui
 
 - **App Name**: Kasbit
 - **Application ID**: `com.bitterbuilt.kasbit`
-- **Flutter SDK**: FVM `3.47.1` (selalu awali perintah dengan `fvm flutter` / `fvm dart`)
+- **Flutter SDK**: FVM `3.50.1` (selalu awali perintah dengan `fvm flutter` / `fvm dart`)
 - **Flavors**: `development`, `staging`, `production` (Very Good CLI setup)
 - **Arsitektur Data**: **Offline-First** (Local SQLite/Drift sebagai *source of truth*) dengan kontrak data yang siap untuk sinkronisasi ke **Home Server API** (`bitterbuilt.my.id`).
 - **State Management**: `flutter_bloc` (`Bloc` / `Cubit`) + `bloc_lint`
