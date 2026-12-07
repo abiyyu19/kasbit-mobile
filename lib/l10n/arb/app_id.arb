@@ -3,5 +3,57 @@
     "appTitle": "Kasbit",
     "@appTitle": {
         "description": "Judul aplikasi"
+    },
+    "commonSave": "Simpan",
+    "@commonSave": {
+        "description": "Tombol simpan"
+    },
+    "commonCancel": "Batal",
+    "@commonCancel": {
+        "description": "Tombol batal"
+    },
+    "commonDelete": "Hapus",
+    "@commonDelete": {
+        "description": "Tombol hapus"
+    },
+    "commonEdit": "Ubah",
+    "@commonEdit": {
+        "description": "Tombol ubah"
+    },
+    "commonAdd": "Tambah",
+    "@commonAdd": {
+        "description": "Tombol tambah"
+    },
+    "commonRetry": "Coba Lagi",
+    "@commonRetry": {
+        "description": "Tombol coba lagi"
+    },
+    "commonLoading": "Memuat...",
+    "@commonLoading": {
+        "description": "Teks status memuat"
+    },
+    "commonEmpty": "Belum ada data",
+    "@commonEmpty": {
+        "description": "Teks status data kosong"
+    },
+    "commonErrorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
+    "@commonErrorGeneric": {
+        "description": "Pesan kesalahan umum"
+    },
+    "navHome": "Beranda",
+    "@navHome": {
+        "description": "Label navigasi beranda"
+    },
+    "navWallets": "Kantong",
+    "@navWallets": {
+        "description": "Label navigasi kantong"
+    },
+    "navTransactions": "Transaksi",
+    "@navTransactions": {
+        "description": "Label navigasi transaksi"
+    },
+    "navBudget": "Anggaran",
+    "@navBudget": {
+        "description": "Label navigasi anggaran"
     }
 }
