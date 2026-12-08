@@ -1,1 +1,2 @@
-// Local database (Drift) setup and tables will be exported here.
+export 'app_database.dart';
+export 'sync_columns.dart';
