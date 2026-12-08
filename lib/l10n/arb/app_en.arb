@@ -3,5 +3,18 @@
     "appTitle": "Kasbit",
     "@appTitle": {
         "description": "Application title"
-    }
+    },
+    "commonSave": "Save",
+    "commonCancel": "Cancel",
+    "commonDelete": "Delete",
+    "commonEdit": "Edit",
+    "commonAdd": "Add",
+    "commonRetry": "Retry",
+    "commonLoading": "Loading...",
+    "commonEmpty": "No data yet",
+    "commonErrorGeneric": "Something went wrong. Please try again.",
+    "navHome": "Home",
+    "navWallets": "Wallets",
+    "navTransactions": "Transactions",
+    "navBudget": "Budget"
 }

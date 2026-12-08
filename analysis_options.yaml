@@ -4,6 +4,8 @@ include:
 analyzer:
   exclude:
     - lib/l10n/gen/*
+    - '**/*.g.dart'
+    - '**/*.freezed.dart'
     - build/**
     - android/**
     - ios/**
@@ -14,3 +16,6 @@ analyzer:
 linter:
   rules:
     public_member_api_docs: false
+
+formatter:
+  trailing_commas: preserve
