@@ -54,6 +54,7 @@ Kasbit adalah aplikasi pencatatan keuangan pribadi (**offline-first**) yang meng
 - [x] `lib/core/` (`Result<T>`, `Failure`, `ViewStatus`, `typedefs`)
 - [x] `lib/app/style/` (`ColorPalette`, `AppSpacing`, `AppCornerRadius`, `AppFontSize`)
 - [x] GitHub Actions `.github/workflows/mobile_ci.yml` + workflow branch `development` → `staging` → `main`
+- [x] **Tahap 1 (`feat/mobile-core-setup`)**: Dependencies inti (`get_it`, `freezed`, `json_serializable`, `drift`, `sqlite3_flutter_libs`, `path_provider`, `uuid`), konfigurasi `l10n` Bahasa Indonesia (`app_id.arb`), `AppTextTheme` (`tabularFigures`) & `AppTheme`, `AppRouter`, `SyncColumns` + `AppDatabase` (Drift), dan `get_it` DI (`configureDependencies`)
 
 ---
 
@@ -61,10 +62,10 @@ Kasbit adalah aplikasi pencatatan keuangan pribadi (**offline-first**) yang meng
 
 Setiap tahap dikerjakan di branch baru dari `development` (format: `feat/mobile-<fitur>`) dan mengikuti pengerjaan fase per fase di `AGENTS.md`.
 
-### Tahap 1 — Fondasi Aplikasi & Local Database (`feat/mobile-core-setup`)
-- Tambah dependencies inti: `get_it`, `auto_route`, `freezed_annotation`, `json_annotation`, `drift`, `sqlite3_flutter_libs`, `path_provider`, `uuid`, `intl` (+ dev: `build_runner`, `auto_route_generator`, `freezed`, `json_serializable`, `drift_dev`).
-- Konfigurasi `l10n` khusus Bahasa Indonesia (`app_id.arb`).
-- Lengkapi `lib/app/style/` (`AppTextTheme` dengan `tabularFigures`, `AppThemes`), `lib/app/di/`, `lib/app/router/` (`AppRouter`), dan `lib/core/database/` (skema Drift).
+### Tahap 1 — Fondasi Aplikasi & Local Database (`feat/mobile-core-setup`) *(Selesai)*
+- [x] Tambah dependencies inti: `get_it`, `auto_route`, `freezed_annotation`, `json_annotation`, `drift`, `sqlite3_flutter_libs`, `path_provider`, `uuid`, `intl` (+ dev: `build_runner`, `auto_route_generator`, `freezed`, `json_serializable`, `drift_dev`).
+- [x] Konfigurasi `l10n` khusus Bahasa Indonesia (`app_id.arb`).
+- [x] Lengkapi `lib/app/style/` (`AppTextTheme` dengan `tabularFigures`, `AppTheme`), `lib/app/di/`, `lib/app/router/` (`AppRouter`), dan `lib/core/database/` (skema Drift).
 
 ### Tahap 2 — Modul Inti `Pencatatan 2026`
 1. **`feat/mobile-wallets`**: Master kategori, rekening utama, dan sub-kantong beserta saldo & mutasi.
